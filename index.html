@@ -125,6 +125,19 @@
     100%{ opacity:0; transform:translateY(-58px) rotate(18deg); }
   }
 
+  /* En pantallas angostas el crew se acomoda en 2 filas y la bocina (abajo-izq)
+     termina tapando al chibi de la 2a fila. La subimos arriba-derecha, lejos del sol
+     y del crew, y volteamos la etiqueta para que quede debajo en vez de arriba. */
+  @media (max-width:640px){
+    #boombox{ left:auto; right:12px; bottom:auto; top:12px; }
+    .boom-label{ top:auto; bottom:-34px; }
+    .boom-label::after{
+      bottom:auto; top:-6px;
+      border-top:none; border-bottom:6px solid var(--coral);
+    }
+    #boombox.on .boom-label::after{ border-bottom-color:var(--sky); border-top-color:transparent; }
+  }
+
   @media (prefers-reduced-motion:reduce){
     .scene,.plane,.chibi,.chibi img,#boombox,.boom-label,.boom-notes span{ animation:none !important; }
     .scene-surf{ opacity:1; }
