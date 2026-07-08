@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Itinerario · Puerto Escondido</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{ --sky:#3D8BFF; --coral:#FF4B3E; --sun:#FFC83D; --sand:#FCEFD0; --navy:#102A4C; --white:#FFFFFF; }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html,body{ min-height:100%; width:100%; font-family:'Nunito',sans-serif; background:var(--sand); }
+
+  .top{ background:var(--sky); padding:28px 18px 46px; text-align:center; position:relative; }
+  .top::after{
+    content:""; position:absolute; left:0; right:0; bottom:-1px; height:40px;
+    background:var(--sand);
+    clip-path:polygon(0 100%,0 40%,8% 30%,20% 45%,35% 20%,50% 40%,65% 15%,80% 38%,92% 22%,100% 40%,100% 100%);
+  }
+  .back-link{
+    display:inline-flex; align-items:center; gap:6px; color:var(--white); text-decoration:none;
+    font-weight:700; font-size:14px; background:rgba(255,255,255,.18); padding:8px 14px; border-radius:999px;
+    margin-bottom:14px;
+  }
+  .back-link:hover{ background:rgba(255,255,255,.3); }
+  .eyebrow{ color:var(--sun); font-weight:800; letter-spacing:1px; font-size:13px; text-transform:uppercase; }
+  h1{ font-family:'Baloo 2',sans-serif; color:var(--white); font-weight:800; font-size:clamp(26px,6vw,42px); margin:6px 0 8px; }
+  .subtitle{ color:var(--sand); font-weight:600; font-size:clamp(13px,2.4vw,16px); }
+
+  .wrap{ max-width:720px; margin:0 auto; padding:26px 16px 60px; }
+
+  .day{
+    background:var(--white); border-radius:20px; padding:20px 22px; margin-bottom:18px;
+    box-shadow:0 6px 18px rgba(16,42,76,.08);
+  }
+  .day h2{
+    font-family:'Baloo 2',sans-serif; color:var(--navy); font-size:clamp(18px,3.2vw,22px);
+    padding-bottom:10px; margin-bottom:12px; border-bottom:3px solid var(--sand);
+    display:flex; align-items:center; gap:8px;
+  }
+  .item{ display:flex; gap:14px; padding:7px 0; align-items:flex-start; }
+  .time{
+    flex:0 0 auto; min-width:64px; font-family:'Baloo 2',sans-serif; font-weight:700;
+    color:var(--sky); font-size:14px; padding-top:1px;
+  }
+  .item.hl .time{ color:var(--coral); }
+  .desc{ font-weight:600; color:var(--navy); font-size:14.5px; line-height:1.4; }
+  .item.hl .desc{ color:var(--coral); font-weight:800; }
+  .desc.tbd{ color:#9aa5b1; font-weight:600; font-style:italic; }
+  .note{
+    margin-top:10px; background:var(--sand); border-radius:12px; padding:10px 14px;
+    font-size:13px; color:var(--navy); font-weight:600; line-height:1.4;
+  }
+  .note b{ color:var(--coral); }
+
+  footer{ text-align:center; padding:20px; color:var(--navy); opacity:.6; font-weight:600; font-size:13px; }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <a class="back-link" href="index.html">← Volver al countdown</a>
+  <div class="eyebrow">Puerto Escondido · Julio 2026</div>
+  <h1>Itinerario 🗺️</h1>
+  <div class="subtitle">Del viernes 10 al sábado 18 de julio</div>
+</div>
+
+<div class="wrap">
+
+  <div class="day">
+    <h2>✈️ Viernes 10 de julio</h2>
+    <div class="item"><div class="time">14:00</div><div class="desc">Encuentro en Forum Buenavista para llegar al AIFA mediante suburbano</div></div>
+    <div class="item"><div class="time">15:30</div><div class="desc">Llegada al Aeropuerto Internacional Felipe Ángeles</div></div>
+    <div class="item"><div class="time">18:45</div><div class="desc">Vuelo de CDMX a Puerto Escondido</div></div>
+    <div class="item"><div class="time">20:00</div><div class="desc">Llegada a Puerto Escondido y traslado en VAN al hotel</div></div>
+    <div class="item"><div class="time">20:30</div><div class="desc">Check-in en Casa de Olas (Punta Zicatela)</div></div>
+    <div class="item"><div class="time">21:30</div><div class="desc">Cena en El Cafecito Zicatela</div></div>
+    <div class="item"><div class="time">22:00</div><div class="desc">Fiesta en CañaBrava y bares de Zicatela</div></div>
+    <div class="note">✈️ <b>Nota:</b> antes de abordar, tendremos tiempo para recorrer el AIFA, comer, conocer sus instalaciones y caminar un poco por el aeropuerto.</div>
+  </div>
+
+  <div class="day">
+    <h2>🏄 Sábado 11 de julio</h2>
+    <div class="item"><div class="time">6:00</div><div class="desc">Despertar y desayunar en el hotel o directo al mar</div></div>
+    <div class="item"><div class="time">8:00</div><div class="desc">Playa Zicatela o Playa Manzanillo</div></div>
+    <div class="item"><div class="time">13:00</div><div class="desc">Comida en el mar</div></div>
+    <div class="item"><div class="time">14:00</div><div class="desc">Raspados en Slurpies con juegos de mesa y fotos</div></div>
+    <div class="item hl"><div class="time">15:00–16:00</div><div class="desc">⚽ Noruega vs Inglaterra (buscar spot)</div></div>
+    <div class="item"><div class="time">19:00</div><div class="desc">"La punta" para cenar o Lychee Thai Food</div></div>
+    <div class="item"><div class="time">20:00</div><div class="desc">Mombasa o Xcaanda y Selina</div></div>
+    <div class="item"><div class="time">23:00</div><div class="desc">Regreso a casa de Olas</div></div>
+  </div>
+
+  <div class="day">
+    <h2>🌊 Domingo 12 de julio</h2>
+    <div class="item"><div class="time">6:00</div><div class="desc">Despertar y desayunar en el hotel o directo al mar</div></div>
+    <div class="item"><div class="time">7:00</div><div class="desc">Playa Carrizalillo (son 170 escalones hacia abajo) — considerar renta de sombrilla y camastros</div></div>
+    <div class="item"><div class="time">9:00</div><div class="desc">Ostiones frescos</div></div>
+    <div class="item"><div class="time">10:00</div><div class="desc">Clase de surf (800 a 1,000 pesos)</div></div>
+    <div class="item"><div class="time">12:00</div><div class="desc">Surfear y nadar</div></div>
+    <div class="item"><div class="time">14:00</div><div class="desc">Comida en el mar</div></div>
+    <div class="item"><div class="time">16:00</div><div class="desc">Atardecer en cualquier playa</div></div>
+    <div class="item"><div class="time">18:00</div><div class="desc">Atardecer</div></div>
+    <div class="item"><div class="time">20:00</div><div class="desc">Restaurante "Calma"</div></div>
+    <div class="item"><div class="time">23:00</div><div class="desc">Regreso a casa de Olas</div></div>
+  </div>
+
+  <div class="day">
+    <h2>🏛️ Lunes 13 de julio</h2>
+    <div class="item"><div class="time">6:00</div><div class="desc">Playa Mazunte (1hr 10 min desde el hotel)</div></div>
+    <div class="item"><div class="time">7:00</div><div class="desc">Desayuno "La palapa del Arquitecto"</div></div>
+    <div class="item"><div class="time">10:00</div><div class="desc">Laguna la Ventanilla, paso en lancha (a considerar)</div></div>
+    <div class="item"><div class="time">12:00</div><div class="desc">Punta Cometa (mirador)</div></div>
+    <div class="item"><div class="time">14:00</div><div class="desc">Restaurante La Empanada</div></div>
+    <div class="item"><div class="time">15:00</div><div class="desc">Andador Rinconcito</div></div>
+    <div class="item"><div class="time">16:00</div><div class="desc">Seguir en Mazunte</div></div>
+    <div class="item"><div class="time">18:00</div><div class="desc">Regreso a Puerto Escondido</div></div>
+  </div>
+
+  <div class="day">
+    <h2>🏍️ Martes 14 de julio</h2>
+    <div class="item"><div class="time">6:00</div><div class="desc">Despertar y desayunar en el hotel o directo al mar</div></div>
+    <div class="item"><div class="time">8:00</div><div class="desc">Playa Coral</div></div>
+    <div class="item hl"><div class="time">13:00–15:00</div><div class="desc">⚽ Semifinales (buscar spot)</div></div>
+    <div class="item"><div class="time">16:00</div><div class="desc">Renta de cuatrimotos para explorar senderos cercanos o playas de los alrededores</div></div>
+    <div class="item"><div class="time">20:00</div><div class="desc">Cena grupal en el centro de Puerto Escondido</div></div>
+  </div>
+
+  <div class="day">
+    <h2>🐬 Miércoles 15 de julio</h2>
+    <div class="item"><div class="time">6:00</div><div class="desc">Desayuno ligero en hotel</div></div>
+    <div class="item"><div class="time">7:00</div><div class="desc">Puerto Angelito</div></div>
+    <div class="item"><div class="time">8:00</div><div class="desc">Tour en lancha para avistamiento de delfines y tortugas (salida desde la playa)</div></div>
+    <div class="item hl"><div class="time">13:00–15:00</div><div class="desc">⚽ Semifinales (buscar spot)</div></div>
+    <div class="item"><div class="time">18:30</div><div class="desc">Caminata y atardecer en Playa Principal</div></div>
+    <div class="item"><div class="time">21:00</div><div class="desc">Cena relajada en la zona de El Adoquín</div></div>
+    <div class="item"><div class="time">23:00</div><div class="desc">Regreso a Casa de Olas</div></div>
+  </div>
+
+  <div class="day">
+    <h2>🌊 Jueves 16 de julio</h2>
+    <div class="item"><div class="time">6:00</div><div class="desc">Despertar y desayunar en el hotel o directo al mar</div></div>
+    <div class="item"><div class="time">8:00</div><div class="desc">Playa San Agustinillo (a 1hr 10 min) — playa de oleaje tranquilo y seguro para nadar. Se puede visitar el pueblo, caminar por su bahía y comer pescado fresco frente al mar</div></div>
+    <div class="item"><div class="time">16:00</div><div class="desc">Regreso al hotel para descansar</div></div>
+    <div class="item"><div class="time">20:00</div><div class="desc">Noche de tragos chill / cena o noche libre</div></div>
+  </div>
+
+  <div class="day">
+    <h2>🤿 Viernes 17 de julio</h2>
+    <div class="item"><div class="time">6:00</div><div class="desc">Despertar y desayunar</div></div>
+    <div class="item"><div class="time">8:00</div><div class="desc">Excursión especial: Playa Estacahuite (Puerto Ángel), a 1hr 25 min — playa pequeña y paradisíaca dividida en tres bahías, excelente para nadar y hacer snorkel por sus arrecifes de coral</div></div>
+    <div class="item"><div class="time">17:00</div><div class="desc">Regreso a Puerto Escondido</div></div>
+    <div class="item"><div class="time">20:00</div><div class="desc">Cena especial del grupo</div></div>
+  </div>
+
+  <div class="day">
+    <h2>✈️ Sábado 18 de julio</h2>
+    <div class="item"><div class="time">8:00</div><div class="desc">Despertar</div></div>
+    <div class="item"><div class="time">10:00</div><div class="desc">Beach Club Bacocho: mañana y tarde en el club de playa. Alberca, camastros, comida y tragos junto al mar para la despedida grupal</div></div>
+    <div class="item"><div class="time">17:30</div><div class="desc">Traslado al aeropuerto</div></div>
+    <div class="item"><div class="time">18:00</div><div class="desc">Llegada al Aeropuerto de Puerto Escondido (PXM) para documentación del vuelo</div></div>
+    <div class="item hl"><div class="time">19:25</div><div class="desc">🛫 Vuelo de regreso hacia la CDMX</div></div>
+  </div>
+
+</div>
+
+
+<footer>Fotógrafos en Puerto Escondido 📸 · Julio 2026</footer>
+
+</body>
+</html>
